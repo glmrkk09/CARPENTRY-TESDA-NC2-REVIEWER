@@ -414,4 +414,5 @@ if(want&&!(typeof qs==='string'&&qs.trim()))Array.from(d.parentElement.children)
 setOpen(d,want);
 const end=performance.now()+DUR+80;(function keep(){const dy=sm.getBoundingClientRect().top-t0;if(Math.abs(dy)>.5)window.scrollBy(0,dy);if(performance.now()<end)requestAnimationFrame(keep)})()},true);
 render();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){})})}</script>
+</body></html>
